@@ -1,0 +1,17 @@
+{
+  "colors": {
+    "background": "#EEF2FF",
+    "surface": "#FFFFFF",
+    "text": "#0F172A",
+    "muted": "#64748B",
+    "primary": "#4338CA",
+    "primary-600": "#3730A3",
+    "primary-400": "#818CF8",
+    "gradient-start": "#4338CA",
+    "gradient-end": "#818CF8"
+  },
+  "radius": {
+    "card": "24px",
+    "button": "16px"
+  }
+}
